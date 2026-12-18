@@ -13,6 +13,7 @@ Reels animados em código, português do Brasil: ganhar, guardar e investir dinh
 ## Produção (Remotion, tudo em código; fica só no PC)
 - Mascote: `src/mascote.tsx` (props humor, boca, mãos, dedos, olhar, bengala). Artes: `src/artes.tsx`. Fonte: Lilita One.
 - Gerar: `npx remotion bundle src/index.tsx --out-dir out/bundle` e depois `npx remotion still out/bundle <Id> saida.png --browser-executable=<caminho em remotion.config.ts>` (o caminho desta pasta é longo demais para o navegador do Remotion).
-- Reel 1: `roteiros/reel01.md` (vídeo em `videos/`, aguarda aprovação; voz escolhida: Mestre Brio `cae522bf-91bf-4222-84fb-10786c5f68c3` no Dark Planner).
+- Reel 1: `roteiros/reel01.md` (aprovado e publicado em 18/12/2026 pela nuvem: https://www.instagram.com/reel/DhGxFMghcnN/; voz escolhida: Mestre Brio `cae522bf-91bf-4222-84fb-10786c5f68c3` no Dark Planner).
 - Novo reel: fala -> áudio (Dark Planner) -> `audio/r16.wav` (16 kHz mono) -> `scripts/tempos.py NN` (tempo das palavras e boca) -> `src/reelNN.tsx` -> `scripts/trilha.py NN` (trilha sintetizada, -14 LUFS) -> render com `--concurrency=10`.
 - Cartola não pode cobrir texto: topo dela = y - 495 x k do componente M. Legenda em y 1385 a 1500.
+- Visual do mascote aprovado com o reel 1. Cada vídeo precisa do OK do usuário antes de publicar, salvo se ele autorizar o lote.
