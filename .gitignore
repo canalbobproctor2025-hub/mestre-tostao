@@ -1,0 +1,13 @@
+.env
+.env.*
+postagem/fila/
+postagem/envio/
+*.tmp
+node_modules/
+out/
+audio/
+__pycache__/
+*.mp3
+*.wav
+*.mp4
+COPIAR-TOKEN.cmd
