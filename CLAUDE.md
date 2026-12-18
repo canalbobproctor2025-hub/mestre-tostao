@@ -9,3 +9,8 @@ Reels animados em código, português do Brasil: ganhar, guardar e investir dinh
 - Relógio DESLIGADO. Para ligar: definir COMECA_EM, reativar o `schedule` em `relogio.yml` e rodar `gh workflow run relogio.yml`. Só com vídeos aprovados pelo usuário.
 - Token da Página no `.env` não expira; acesso aos dados até 18/03/2027 (renovar antes). Para o GitHub: `python scripts/copiar_token.py` copia o token e o usuário cola.
 - Segredos só no `.env` (PC) e nos segredos do GitHub.
+
+## Produção (Remotion, tudo em código; fica só no PC)
+- Mascote: `src/mascote.tsx` (props humor, boca, mãos, dedos, olhar, bengala). Artes: `src/artes.tsx`. Fonte: Lilita One.
+- Gerar: `npx remotion bundle src/index.tsx --out-dir out/bundle` e depois `npx remotion still out/bundle <Id> saida.png --browser-executable=<caminho em remotion.config.ts>` (o caminho desta pasta é longo demais para o navegador do Remotion).
+- Reel 1: `roteiros/reel01.md` (aguarda aprovação do usuário; voz ainda não escolhida).

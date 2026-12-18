@@ -11,3 +11,11 @@ __pycache__/
 *.wav
 *.mp4
 COPIAR-TOKEN.cmd
+# só no PC: produção não vai para o repositório público
+src/
+roteiros/
+identidade/*.png
+package.json
+package-lock.json
+tsconfig.json
+remotion.config.ts
