@@ -23,3 +23,5 @@ scripts/tempos.py
 scripts/trilha.py
 public/
 vozes/
+scripts/*lote*
+scripts/folha.py
