@@ -11,7 +11,7 @@ if "--testar" in sys.argv:
     sys.exit("ok")
 subprocess.run(["clip"], input=token, text=True, check=True)
 print("TOKEN COPIADO.\n")
-print("Agora, na aba do GitHub que já está aberta no Chrome:")
+print("Agora, na aba do GitHub que está aberta no navegador do app:")
 print("  1. Clique no campo Secret e aperte CTRL+V")
 print("  2. Clique no botão verde Add secret\n")
 print("Se a aba foi fechada, abra:")
