@@ -100,3 +100,4 @@
 [2026-12-28 18:01:00] lote02/49-promocao-voce-nao-economizou: PUBLICADO https://www.instagram.com/reel/Dhgawo7I-dH/
 [2026-12-28 21:00:05] lote02/50-10-licoes-para-2027: enviando vídeo...
 [2026-12-28 21:00:54] lote02/50-10-licoes-para-2027: PUBLICADO https://www.instagram.com/reel/DhgvWZYPeRJ/
+[2026-12-29 08:00:05] Fila vazia: nada para postar.
